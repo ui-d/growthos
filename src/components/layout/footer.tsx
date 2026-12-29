@@ -180,6 +180,10 @@ export function Footer() {
               <Link href="/license" className="hover:text-foreground transition-colors underline-offset-4 hover:underline">
                 MIT License
               </Link>
+              {" · Built by "}
+              <a href="https://letdawid.work" className="hover:text-foreground transition-colors underline underline-offset-4">
+                Dawid Nawrocki
+              </a>
             </p>
             <div className="flex items-center gap-4 text-sm text-muted-foreground">
               <span>Built with care for growth teams</span>
